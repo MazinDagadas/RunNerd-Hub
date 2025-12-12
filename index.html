@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Author" content="Mazin Dagadas">
+    <meta name="Description" content="RunNerd offers tips, training plans, gear reviews, and motivation to help you start and enjoy your running journey.">
+    <meta name="Keywords" content="HTML, CSS, Headtags, Running">
+    <title>RunNerd Hub</title>
+    <link rel="icon" type="image/jpg" href="RunNerdIMG/Logo.jpg">
+    <link rel="stylesheet" href="RunNerdStyles/running.css">
+    <link rel="stylesheet" href="fontawesome-free-6.5.1-web/css/all.min.css">
+    <script src="RunNerdJS/run.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>RunNerd Hub</h1>
+        <p>Your go-to source for running fitness tips, workouts, and gear reviews.</p>
+    </header>
+    
+    <nav>
+        <div class="nav-container">
+            <div class="logo">RunNerd Hub</div>
+            <button class="burger" onclick="toggleNav()"><span></span><span></span><span></span></button>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#training">Training</a>
+                <a href="#nutrition">Nutrition</a>
+                <a href="#warmup">Warm-Up & Recovery</a>
+                <a href="#gear">Gear & Accessories</a>
+                <a href="#other">Other Topics</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN: wraps all visible page content -->
+    <main>
+
+    <div class="container" id="home">
+        <h2>Welcome to RunNerd Hub</h2>
+        <p>Whether you're a beginner or a advance runner, find expert advice on improving your running game. Explore our categorized Topics below.</p>
+
+     <!-- Embedded YouTube Video -->
+        <div class="video-section">
+            <h3>Proper Running Form</h3>
+            <iframe width="100%" height="400" src="https://www.youtube.com/embed/gsUL3a1CxUQ?si=_Cfd97Kx0aCaeBcX" 
+            title="YouTube video" frameborder="0" allowfullscreen></iframe>
+        </div>
+
+        <!-- Local MP4 Video -->
+        <div class="video-section">
+             <h3>Watch: Running Tips for Beginners</h3>
+            <video width="100%" controls>
+                <source src="RunNerdAssets/mp4-vid/BeginnerTips.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+        
+    <!-- START OF TRAINING WORKOUT SECTION -->    
+    <!-- RUNNING WORKOUT ARTICLE CARD -->
+    <div class="artic-container" id="articles-training">
+        
+        <div class="category" id="training">
+            <h2><i class="fas fa-running"></i> Training Workouts</h2>
+            <div class="articles-grid">
+                
+                <div class="article">
+                    <div class="article-img">
+                        <img src="RunNerdIMG/running-track.png" alt="Running track">
+                    </div>
+                    <div class="article-content">
+                        <h3>Top 5 Running Workouts for Speed and Endurance</h3>
+                        <div class="article-meta"><span>By: RunNerd</span></div>
+                        <p>Build speed with intervals: Warm up, then 30 seconds sprint/1 minute jog x 8. For endurance, try long runs: Increase mileage by 10% weekly. Hill repeats strengthen legs—find a 100m incline and repeat 8-10 times.</p>
+                        
+                        <a href="#workouts" class="button">Read More </a>
+                    </div>
+                </div>
+                
+                <!-- STRENGHT TRAINING ARTICLE CARD -->
+                <div class="article">
+                        <div class="article-img">
+                            <img src="RunNerdIMG/strength-training.jpg" alt="Strength training">
+                        </div>
+                        <div class="article-content">
+                                <h3>Strength Training for Runners: Key Exercises</h3>
+                            <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Build core and legs with planks, squats, and lunges. Do 2-3 sessions weekly. This improves running efficiency and reduces injury risk.</p>
+                                
+                                <a href="#strength" class="button">Read More </a>            
+                        </div>
+                </div>
+                    
+                <!-- HILL TRAINING ARTICLE CARD -->
+                <div class="article">
+                        <div class="article-img">
+                            <img src="RunNerdIMG/Hill-Training.jpg" alt="Hill training">
+                        </div>
+                        <div class="article-content">
+                                <h3>Hill Training for Runners: Build Power and Speed</h3>
+                            <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Hill training strengthens legs, improves running economy, and boosts speed. Incorporate uphill and downhill runs into your routine for better performance.</p>
+                                    
+                                <a href="#hill-training" class="button">Read More </a>
+                        </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- START OF NUTRITION AND DIET SECTION -->
+    <div class="artic-container" id="articles-nutrition">
+        
+        <div class="category" id="nutrition">
+            <h2><i class="fas fa-utensils"></i> Nutrition and diet</h2>
+            <div class="articles-grid">
+                
+                <div class="article">
+                    <div class="article-img">
+                        <img src="RunNerdIMG/Foods.jpg" alt="Healthy meal">
+                    </div>
+                    <div class="article-content">
+                        <h3>Nutrition for Runners: What to Eat Before, During, and After</h3>
+                        <div class="article-meta"><span>By: RunNerd</span></div>
+                        <p>Pre-run: Eat a banana or oatmeal 1-2 hours before for energy. During long runs (>90 min), consume gels or fruit. Post-run: Replenish with a smoothie (protein + carbs) within 30 minutes.</p>
+                        
+                        <a href="#Healthy" class="button">Read More </a>
+                    </div>
+                </div>
+
+                <!-- KETO DIET ARTICLE CARD -->
+                <div class="article">
+                    <div class="article-img">
+                        <img src="RunNerdIMG/keto diet.jpg" alt="Keto diet">
+                    </div>
+                    <div class="article-content">
+                        <h3>Keto Diet for Runners: Pros and Cons</h3>
+                        <div class="article-meta"><span>By: RunNerd</span></div>
+                        <p>Keto focuses on fats, low carbs. Pros: Sustained energy for long runs. Cons: Initial fatigue, electrolyte imbalance. Monitor ketones.</p>
+                            
+                        <a href="#keto" class="button">Read More </a>
+                    </div>
+                </div>
+
+                <!-- WEIGHT LOSS ARTICLE CARD -->
+                 <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/weight-loss.jpg" alt="Weight loss">
+                            </div>
+                            <div class="article-content">
+                                <h3>Running for Weight Loss: Effective Strategies</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Combine running with calorie deficit: Aim for 500 kcal burn per session. Mix steady runs with intervals. Track with apps.</p>
+                                    
+                                <a href="#weightloss" class="button">Read More </a>
+                            </div>
+                        </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- START OF WARMUP AND RECOVERY SECTION -->       
+    <div class="artic-container" id="Warmup-Recovery">
+        
+        <div class="category" id="warmup">
+            <h2><i class="fas fa-heartbeat"></i> Warm-Up & Recovery</h2>
+            <div class="articles-grid">
+
+                <!-- POST RUN ARTICLE CARD -->
+                <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/postrun-recovery.jpg" alt="Post-run stretches">
+                            </div>
+                            <div class="article-content">
+                                <h3>Post-Run Stretches: Essential Routines</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Hamstring stretch: Sit and reach toes, hold 30 seconds. Quad stretch: Pull heel to glutes. Do after every run.</p>
+                                    
+                                <a href="#stretches" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+                <!-- DYNAMIC WARM-UP ARTICLE CARD -->
+                <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/dynamic warmup.jpg" alt="Dynamic warm-up">
+                            </div>
+                            <div class="article-content">
+                                <h3>Dynamic Warm-Up Routines for Runners</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Dynamic warm-ups prepare your body for running by increasing blood flow and improving mobility. Include leg swings, arm circles, and high knees.</p>
+                                    
+                                <a href="#dynamic-warmup" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+                <!-- ACTIVE RECOVERY ARTICLE CARD -->
+                <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/light walking.jpg" alt="Active recovery">
+                            </div>
+                            <div class="article-content">
+                                <h3>Active Recovery: Light Exercise Between Runs</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Active recovery involves low-intensity activities like walking, swimming, 
+                                or yoga to promote blood flow and reduce muscle soreness without overexertion.</p>
+                                    
+                                <a href="#active-recovery" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- START OF GEAR AND ACCESSORIES SECTION -->
+    <div class="artic-container" id="Gear-Accessories">
+        
+        <div class="category" id="gear">
+            <h2><i class="fas fa-shoe-prints"></i> Gear & Accessories</h2>
+            <div class="articles-grid">
+
+                <!-- RUNNING GEAR ARTICLE CARD -->
+                <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/running shoes.jpeg" alt="Running shoes">
+                            </div>
+                            <div class="article-content">
+                                <h3>Best Running Gear for 2025: Reviews and Picks</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Choosing the right running gear can enhance performance, prevent injuries, and make running more enjoyable. 
+                                    From shoes to watches, we've reviewed top picks for 2025 based on comfort, durability, and value.</p>
+                                    
+                                <a href="#modal-gear" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+                <!-- GEAR MAINTENANCE ARTICLE CARD -->
+                <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/gear-maintenance.jpg" alt="Gear maintenance">
+                            </div>
+                            <div class="article-content">
+                                <h3>Gear Maintenance: Cleaning and Storing Shoes</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Clean shoes weekly with soap and water. Air dry away from heat. 
+                                    Replace every 300-500 miles. Store in cool, dry places.</p>
+                                    
+                                <a href="#maintenance" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+                <!-- RUNNING APPS ARTICLE CARD -->
+                <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/running-apps.jpg" alt="Running apps">
+                            </div>
+                            <div class="article-content">
+                                <h3>Running Apps and Gadgets: Top Picks</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Strava for social tracking. Nike Run Club for guided workouts. Gadgets: Heart rate monitors and GPS watches for data.</p>
+                                    
+                                <a href="#apps" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- START OF OTHER TOPICS SECTION -->
+    <div class="artic-container" id="Other-Topics">
+        
+        <div class="category" id="other">
+            <h2><i class="fas fa-book-open"></i> Other Topics</h2>
+            <div class="articles-grid">
+
+                <!-- BEGINNER RUNNING ARTICLE CARD -->
+                <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/newbie.jpg" alt="Running shoes">
+                            </div>
+                            <div class="article-content">
+                                <h3>Beginner's Guide to Running: Start Strong</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Running is a fantastic way to boost fitness, but starting right is key. Begin with a 5K plan: Walk 1 minute, run 1 minute for 20 minutes, 3x/week. Invest in good shoes to prevent injuries.</p>
+                                    
+                                <a href="#beginner" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+                <!-- TRAIL RUNNING ARTICLE CARD -->
+                 <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/trail running.jpg" alt="Trail running">
+                            </div>
+                            <div class="article-content">
+                                <h3>Trail Running Basics: Gear and Safety</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Choose grippy shoes for trails. Carry water, map, and first aid. Run with a buddy, inform someone of your route.</p>
+                                    
+                                <a href="#trail" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+                <!-- RUNNING FORM ARTICLE CARD -->
+                 <div class="article">
+                            <div class="article-img">
+                                <img src="RunNerdIMG/Running-Form.jpg" alt="Proper form">
+                            </div>
+                            <div class="article-content">
+                                <h3>Proper Running Form</h3>
+                                <div class="article-meta"><span>By: RunNerd</span></div>
+                                <p>Discover essential running techniques to improve your posture, cadence, foot strike, and breathing. This tutorial helps you run more efficiently, reduce the risk of injury, and enjoy every step of your training.</p>
+                                    
+                                <a href="#form" class="button">Read More </a>     
+                            </div>
+                        </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT & CONTACT -->
+     <section class="about-contact" id="about">
+    <h2>About Us</h2>
+    
+    <input type="checkbox" id="about-toggle" hidden>
+    
+    <label for="about-toggle" class="accordion-header">
+        Read Statement
+    </label>
+    
+    <div class="accordion-content">
+        <p>
+            This entire website is my personal project, dedicated to giving you practical, no-nonsense running tips. 
+            I make sure every piece of advice is backed by credible sources and my own time on the road, so you can train hard. 
+            Whether you're aiming for your first mile or your next marathon, I'm here to help you stay consistent and focused. 
+            Thanks for stopping by!
+        </p>
+    </div>
+    
+</section>
+
+<section class="about-contact" id="contact">
+    <h2>Contact</h2>
+    <p>
+        Have questions, suggestions, or collaboration ideas? We'd love to hear from you!<br>
+        Stay updated with tips, guides, and new running content.  
+        <br><br>
+        
+        <i class="fas fa-envelope"></i> <strong>Email:</strong> dagadasmazin@gmail.com  
+        <br>
+        
+        <i class="fas fa-phone"></i> <strong>Phone:</strong> +63 9814991374 
+    </p>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/mazin.dagadas.5/" target="_blank" rel="noopener noreferrer" title="Connect on Facebook">
+            <i class="fab fa-facebook-square"></i>
+        </a>
+        
+        <a href="https://x.com/xczen_18" target="_blank" rel="noopener noreferrer" title="Follow on X (Twitter)">
+            <i class="fab fa-x-twitter"></i>
+        </a>
+        
+        <a href="https://www.instagram.com/maznblu.sd/" target="_blank" rel="noopener noreferrer" title="Follow on Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+
+    <a href="contact.html" class="contact-btn">Go to Contact Form</a>
+</section>
+
+    </main>
+    <!-- END MAIN -->
+
+<!-- This is where the content of the MODALS start: moved out of main so they don't affect layout -->
+
+<!-- RUNNING WORKOUT READ MORE MODAL -->            
+<div id="workouts" class="modal">
+    <div class="modal-content">
+        
+        <a href="#training" class="close">&times;</a> 
+
+        <h2>Top 5 Running Workouts</h2>
+        <p>Quick, effective workouts to build speed, endurance, and running efficiency.</p>
+
+        <h3>1. Interval Training</h3>
+        <p><strong>Focus:</strong> Speed + VO2 max</p>
+        <ul>
+            <li>30–60s hard / 1–2 min easy (6–10 rounds)</li>
+            <li>Boosts power + oxygen use</li>
+            <li>Example: 400m fast, 2-min jog</li>
+        </ul>
+
+        <h3>2. Tempo Runs</h3>
+        <p><strong>Focus:</strong> Faster sustained pace</p>
+        <ul>
+            <li>20–30 min “comfortably hard”</li>
+            <li>Improves pacing + fatigue control</li>
+        </ul>
+
+        <h3>3. Hill Repeats</h3>
+        <p><strong>Focus:</strong> Strength + power</p>
+        <ul>
+            <li>Short uphill sprints with walk-down recovery</li>
+            <li>Great for leg drive + running economy</li>
+        </ul>
+
+        <h3>4. Long Slow Distance</h3>
+        <p><strong>Focus:</strong> Aerobic endurance</p>
+        <ul>
+            <li>Easy pace, 60–120+ minutes</li>
+            <li>Builds strong base + stamina</li>
+        </ul>
+
+        <h3>5. Fartlek</h3>
+        <p><strong>Focus:</strong> Speed-endurance</p>
+        <ul>
+            <li>Mix fast bursts + easy jogs</li>
+            <li>Example: Fast to next tree, slow to next</li>
+        </ul>
+
+        <h3>Pro Tips</h3>
+        <ul>
+            <li>Rest 1–2 days between hard sessions</li>
+            <li>Increase distance gradually</li>
+            <li>Track progress weekly</li>
+        </ul>
+    </div>
+</div>
+              
+
+<!-- STRENGHT TRAINING READ MORE MODAL -->
+<div id="strength" class="modal">
+    <div class="modal-content">
+        
+        <a href="#training" class="close">&times;</a> 
+
+        <h2>Strength Training for Runners</h2>
+        <p>Build power, stability, and injury resistance.</p>
+
+        <h3>Key Exercises</h3>
+
+        <h4>Core</h4>
+        <ul>
+            <li>Plank 20 to 60s</li>
+            <li>Bird-Dog  10 to 15 reps</li>
+            <li>Russian Twists  15 to 20 reps</li>
+        </ul>
+
+        <h4>Lower Body</h4>
+        <ul>
+            <li>Squats  10 to 15 reps</li>
+            <li>Lunges  8 to 12 per leg</li>
+            <li>Calf Raises  15 to 20 reps</li>
+        </ul>
+
+        <h4>Functional</h4>
+        <ul>
+            <li>Step-Ups  10 reps</li>
+            <li>Deadlifts  8 to 12 reps</li>
+            <li>Single-Leg Balance  30 to 60s</li>
+        </ul>
+
+        <h3>Pro Tips</h3>
+        <ul>
+            <li>2 to 3 sessions weekly</li>
+            <li>Prioritize form</li>
+            <li>Increase reps gradually</li>
+        </ul>
+    </div>
+</div>
+
+<!-- HILL TRAINING READ MORE MODAL -->
+<div id="hill-training" class="modal">
+    <div class="modal-content">
+
+        <a href="#training" class="close">&times;</a> 
+
+        <h2>Hill Training</h2>
+        <p>Boost strength, speed, and running economy.</p>
+
+        <h3>Benefits</h3>
+        <ul>
+            <li>Stronger legs</li>
+            <li>Improved speed</li>
+            <li>Better resilience</li>
+        </ul>
+
+        <h3>Workout Types</h3>
+        <ul>
+            <li>Hill Repeats: 6–10 sprints</li>
+            <li>Long Climbs: 10–20 min uphill</li>
+            <li>Downhill Control Runs</li>
+        </ul>
+
+        <h3>Form Tips</h3>
+        <ul>
+            <li>Short strides uphill</li>
+            <li>Relax downhill</li>
+            <li>Use arms for power</li>
+        </ul>
+
+        <h3>Progression</h3>
+        <ul>
+            <li>Start with 4–6 reps</li>
+            <li>Add 1–2 weekly</li>
+            <li>Rest 48 hours after hill sessions</li>
+        </ul>
+    </div>
+</div>
+
+
+<!-- NUTRITION MODALS -->
+<div id="Healthy" class="modal">
+    <div class="modal-content">
+        <a href="#nutrition" class="close">&times;</a>
+        
+        <h2>Nutrition for Runners: What to Eat Before, During, and After</h2>
+
+        <p>
+            <strong>Before your run:</strong>  
+            Eat 1–2 hours before running. Good options include:
+            - A banana (easy carbs for quick energy)  
+            - Oatmeal with honey (slow-release carbs)  
+            - Toast with peanut butter (carbs + slight fat for stability)  
+            Avoid heavy meals and high-fat foods—they slow digestion and may cause cramps.
+        </p>
+
+        <p>
+            <strong>During your run (for runs longer than 90 minutes):</strong>  
+            Your glycogen stores drop, so refuel every 45 minutes.  
+            Use:
+            - Energy gels  
+            - Dried fruits (dates, raisins)  
+            - Sports drinks with electrolytes  
+            These maintain energy and prevent dizziness or early fatigue.
+        </p>
+
+        <p>
+            <strong>After your run:</strong>  
+            Aim to refuel within 30 minutes. Great choices:
+            - Protein smoothie (banana + yogurt + oats)  
+            - Chocolate milk (ideal carb-to-protein ratio)  
+            - Rice + chicken or tofu  
+            This restores muscle fibers and rebuilds energy stores.
+        </p>
+
+    </div>
+</div>
+
+<div id="keto" class="modal">
+    <div class="modal-content">
+        <a href="#nutrition" class="close">&times;</a>
+
+        <h2>Keto Diet for Runners: Pros and Cons</h2>
+
+        <p>
+            The ketogenic diet focuses on very low carbs and high fats, pushing your body into ketosis, where it burns fat for fuel. Some runners use it to improve endurance, but results vary.
+        </p>
+
+        <p>
+            <strong>Pros of keto for runners:</strong><br>
+            - More stable long-run energy (less reliance on carbs)  
+            - Reduced hunger and cravings  
+            - Can improve fat adaptation, useful for ultra-distance runners  
+        </p>
+
+        <p>
+            <strong>Cons of keto:</strong><br>
+            - "Keto flu" during the first 1–2 weeks (fatigue, headaches)  
+            - Slower sprint and interval performance (carbs fuel speed)  
+            - Risk of electrolyte imbalance (sodium, potassium, magnesium)  
+            - Hard to maintain strict carb limits  
+        </p>
+
+        <p>
+            <strong>Tip:</strong> If you try keto, monitor electrolytes and increase salt intake. Test your performance with and without keto to see which fits your running goals.
+        </p>
+    </div>
+</div>
+
+<div id="weightloss" class="modal">
+    <div class="modal-content">
+
+        <a href="#nutrition" class="close">&times;</a>
+
+        <h2>Running for Weight Loss: Effective Strategies</h2>
+
+        <p>
+            Running can burn 300–600+ calories per session depending on intensity and weight. To lose fat, combine smart running sessions with mindful eating.
+        </p>
+
+        <p>
+            <strong>Best strategies for weight loss:</strong><br>
+            - Aim for a 300–500 calorie daily deficit (safe and sustainable)  
+            - Alternate steady-state runs with interval training  
+            - Add hill runs once a week to boost leg strength and calorie burn  
+        </p>
+
+        <p>
+            <strong>Examples of effective workouts:</strong><br>
+            - 30-minute moderate run  
+            - 15-minute HIIT run (1-minute sprint, 1-minute walk)  
+            - 45-minute long slow distance run (LSD)  
+        </p>
+
+        <p>
+            <strong>Extra tips:</strong><br>
+            - Track calories burned using apps like Strava or Nike Run Club  
+            - Stay consistent—3 to 5 runs per week works best  
+            - Pair running with light strength training to boost metabolism  
+        </p>
+    </div>
+</div>
+
+<!-- WARMUP MODALS -->
+<div id="stretches" class="modal">
+    <div class="modal-content">
+
+        <a href="#Warmup-Recovery" class="close">&times;</a>
+
+        <h2>Post-Run Stretches: Essential Routines</h2>
+        <p>
+            Stretching after your run helps improve flexibility, reduce muscle tightness, and support recovery. 
+            Hold each stretch for 20–30 seconds and avoid bouncing.
+        </p>
+
+        <p>
+            <strong>Essential Stretches:</strong><br>
+            - <strong>Hamstring Stretch:</strong> Sit with one leg extended and reach for your toes. Feel the stretch along the back of the thigh.<br>
+            - <strong>Quadriceps Stretch:</strong> Stand, bend one knee, and gently pull your heel toward your glutes.<br>
+            - <strong>Calf Stretch:</strong> Lean against a wall with one leg extended back to stretch the lower leg muscles.<br>
+            - <strong>Hip Flexor Stretch:</strong> Step into a lunge and gently push the hips forward to release tight hip flexors.
+        </p>
+
+        <p>
+            Perform these stretches after every run to maintain mobility and reduce soreness.
+        </p>
+    </div>
+</div>
+
+<div id="dynamic-warmup" class="modal">
+    <div class="modal-content">
+        <a href="#Warmup-Recovery" class="close">&times;</a>
+
+        <h2>Dynamic Warm-Up Routines for Runners</h2>
+
+        <p>
+            Dynamic warm-ups prepare your body for running by increasing blood flow, improving mobility, 
+            and activating the muscles needed for efficient movement. They are more effective than static 
+            stretches before a run.
+        </p>
+
+        <h3>Key Benefits:</h3>
+        <ul>
+            <li>Increases muscle temperature and blood flow</li>
+            <li>Improves joint mobility and range of motion</li>
+            <li>Enhances neuromuscular coordination</li>
+            <li>Reduces injury risk by preparing muscles and joints</li>
+            <li>Boosts performance by activating the right muscles</li>
+        </ul>
+
+        <h3>Essential Dynamic Warm-Up Exercises:</h3>
+        <ol>
+            <li><strong>Leg Swings:</strong> Stand on one leg and swing the other forward and backward. Perform 10–15 swings per leg.</li>
+            <li><strong>Arm Circles:</strong> Hold arms to the side and make small-to-large circles in both directions. 10–15 per direction.</li>
+            <li><strong>High Knees:</strong> March or jog in place, lifting knees high. Continue for 30–60 seconds.</li>
+            <li><strong>Butt Kicks:</strong> Jog lightly while kicking heels toward the glutes. Do this for 30–60 seconds.</li>
+            <li><strong>Torso Twists:</strong> Stand with feet shoulder-width apart and rotate the upper body side to side. 10–15 twists per side.</li>
+        </ol>
+
+        <p>
+            Complete your dynamic warm-up for 5–10 minutes before each run. 
+            Begin with a light walk or jog to ease your body into movement.
+        </p>
+    </div>
+</div>
+
+<div id="active-recovery" class="modal">
+    <div class="modal-content">
+        <a href="#Warmup-Recovery" class="close">&times;</a>
+
+        <h2>Active Recovery: Light Exercise Between Runs</h2>
+
+        <p>
+            Active recovery involves performing low-intensity exercises on rest days to promote healing, 
+            maintain mobility, and reduce soreness without adding extra fatigue. It’s an essential part of a balanced running program.
+        </p>
+
+        <h3>Why Active Recovery Matters:</h3>
+        <ul>
+            <li>Improves blood flow and nutrient delivery to muscles</li>
+            <li>Reduces muscle stiffness and soreness</li>
+            <li>Enhances flexibility and mobility</li>
+            <li>Prevents mental burnout from inactivity</li>
+            <li>Helps maintain a consistent fitness baseline</li>
+        </ul>
+
+        <h3>Effective Active Recovery Activities:</h3>
+        <ol>
+            <li><strong>Light Walking or Hiking:</strong> 20–45 minutes at an easy pace, focusing on relaxation.</li>
+            <li><strong>Swimming or Water Aerobics:</strong> Low-impact activity that provides full-body movement with minimal strain.</li>
+            <li><strong>Yoga or Stretching:</strong> Perform gentle poses to improve flexibility and relieve tension.</li>
+            <li><strong>Cycling at Easy Pace:</strong> 20–40 minutes of smooth pedaling at conversational intensity.</li>
+            <li><strong>Foam Rolling or Self-Massage:</strong> Spend 5–10 minutes releasing tight muscle groups.</li>
+        </ol>
+
+        <p>
+            Active recovery should feel refreshing, not tiring. Aim for 1–2 sessions per week, especially after long runs or challenging workouts.
+        </p>
+    </div>
+</div>
+
+
+<!-- GEAR MODALS -->
+<div id="modal-gear" class="modal">
+    <div class="modal-content">
+
+        <a href="#Gear-Accessories" class="close">&times;</a>
+
+        <h2>Best Running Gear: Essential Equipment for All Levels</h2>
+
+        <p>Choosing the right running gear improves comfort, performance, and safety. Whether you're just starting or training for advanced distances, having gear suited to your level helps you run efficiently and stay injury-free.</p>
+
+        <h3>Best Running Gear for Beginners</h3>
+        <ul>
+            <li><strong>Neutral Running Shoes:</strong> Soft cushioning, stable support. Examples: Nike Revolution, Adidas Duramo, Asics Gel-Contend.</li>
+            <li><strong>Lightweight Shorts and Shirt:</strong> Moisture-wicking to keep you dry.</li>
+            <li><strong>Basic Sports Watch or App:</strong> Track distance using Strava, Nike Run Club, or your phone.</li>
+            <li><strong>Water Bottle:</strong> A simple handheld bottle for hydration.</li>
+            <li><strong>Running Socks:</strong> Prevents blisters and heel rubbing.</li>
+        </ul>
+
+        <h3>Best Running Gear for Intermediate Runners</h3>
+        <ul>
+            <li><strong>Responsive Running Shoes:</strong> Designed for longer distances. Examples: Brooks Ghost, Nike Pegasus, Hoka Clifton.</li>
+            <li><strong>Technical Apparel:</strong> Quick-dry shirts, compression shorts, and breathable fabrics.</li>
+            <li><strong>Running Belt or Vest:</strong> Store phones, gels, or water on longer runs.</li>
+            <li><strong>GPS Watch:</strong> Helps track pace, cadence, heart rate, and intervals.</li>
+            <li><strong>Anti-Chafe Balm:</strong> Prevents irritation during long runs.</li>
+        </ul>
+
+        <h3>Best Running Gear for Advanced Runners</h3>
+        <ul>
+            <li><strong>Performance Shoes:</strong> Lightweight, fast, often with carbon plates. Examples: Nike Vaporfly, Adidas Adizero Pro, Saucony Endorphin Pro.</li>
+            <li><strong>Hydration Vest:</strong> For marathon training or trail running with multiple pockets and water storage.</li>
+            <li><strong>Heart Rate Monitor Chest Strap:</strong> More accurate data for advanced training.</li>
+            <li><strong>Technical Compression Gear:</strong> Supports circulation and reduces fatigue.</li>
+            <li><strong>High-Lumen Running Headlamp:</strong> Essential for early morning or night runs.</li>
+        </ul>
+
+        <p>Using the right gear for your level helps prevent injuries, boosts confidence, and improves overall performance. Upgrading equipment gradually as you progress is highly recommended.</p>
+    </div>
+</div>
+
+<div id="maintenance" class="modal">
+    <div class="modal-content">
+        <a href="#Gear-Accessories" class="close">&times;</a>
+
+        <h2>Gear Maintenance: How to Care for Your Running Equipment</h2>
+
+        <p>Proper maintenance extends the life of your running gear and ensures consistent performance. Taking care of your shoes, clothing, and accessories prevents wear and tear and saves money in the long run.</p>
+
+        <h3>Running Shoes</h3>
+        <ul>
+            <li><strong>Rotate Your Shoes:</strong> Using two pairs alternately helps maintain cushioning and reduces overuse wear.</li>
+            <li><strong>Air-Dry After Runs:</strong> Avoid direct sunlight and never use a dryer, which can damage the foam.</li>
+            <li><strong>Replace Every 500–800 km:</strong> Worn-out shoes lose support and increase injury risk.</li>
+        </ul>
+
+        <h3>Running Clothes</h3>
+        <ul>
+            <li><strong>Use Gentle Wash Cycles:</strong> Wash in cold water to protect fabric quality.</li>
+            <li><strong>Avoid Fabric Softeners:</strong> They clog moisture-wicking fibers.</li>
+            <li><strong>Air-Dry Only:</strong> Prevents shrinking and maintains elasticity.</li>
+        </ul>
+
+        <h3>Accessories</h3>
+        <ul>
+            <li><strong>Hydration Bottles:</strong> Rinse after each use to prevent odor and bacteria.</li>
+            <li><strong>GPS Watches:</strong> Update software regularly and clean sensors for accurate readings.</li>
+            <li><strong>Headlamps:</strong> Check battery levels and clean the lens for maximum brightness.</li>
+        </ul>
+
+        <p>With consistent care, your running equipment will last longer, stay hygienic, and perform as intended during every run.</p>
+    </div>
+</div>
+
+<div id="apps" class="modal">
+    <div class="modal-content">
+        <a href="#Gear-Accessories" class="close">&times;</a>
+
+        <h2>Running Apps and Gadgets: Tools to Enhance Your Training</h2>
+
+        <p>Modern running apps and gadgets help runners track progress, analyze performance, and stay motivated. These tools are ideal for runners who want structure, feedback, and accurate data.</p>
+
+        <h3>Recommended Running Apps</h3>
+        <ul>
+            <li><strong>Strava:</strong> Tracks runs, records pace, distance, and creates a social community for motivation.</li>
+            <li><strong>Nike Run Club (NRC):</strong> Offers guided runs, coaching plans, and voice feedback.</li>
+            <li><strong>MapMyRun:</strong> Provides route planning, distance tracking, and training insights.</li>
+            <li><strong>Pacer:</strong> Ideal for beginners with simple tracking and health insights.</li>
+            <li><strong>Adidas Running App (Runtastic):</strong> Includes training graphs and progress monitoring.</li>
+        </ul>
+
+        <h3>Useful Running Gadgets</h3>
+        <ul>
+            <li><strong>GPS Running Watch:</strong> Tracks pace, cadence, heart rate, and distance in real time.</li>
+            <li><strong>Wireless Running Earbuds:</strong> Sweat-proof and secure-fit options for long runs.</li>
+            <li><strong>Heart Rate Monitor:</strong> Provides more accurate data than wrist-based sensors.</li>
+            <li><strong>Foot Pod Sensors:</strong> Measures cadence, stride, and power for advanced runners.</li>
+            <li><strong>Headlamps:</strong> Essential for night training or low-light environments.</li>
+        </ul>
+
+        <p>Apps and gadgets help runners analyze performance, create structured training, and stay consistent. Using them wisely can significantly improve long-term results.</p>
+    </div>
+</div>
+
+
+<!-- OTHER TOPICS MODALS -->
+<div id="beginner" class="modal">
+    <div class="modal-content">
+        <a href="#Other-Topics" class="close">&times;</a>
+
+        <h2>Beginner's Guide to Running: Start Strong</h2>
+        <p>
+            Running is one of the simplest and most effective ways to improve cardiovascular fitness. 
+            For beginners, the goal is to build endurance gradually without overwhelming the body. 
+            Experts from the Mayo Clinic and Runner’s World recommend using a run-walk approach to prevent injury and improve consistency.
+        </p>
+
+        <h3>Beginner-Friendly Starter Plan (3x per week)</h3>
+        <ul>
+            <li><strong>Warm-up:</strong> 5 minutes brisk walking</li>
+            <li><strong>Workout:</strong> Run 1 minute → Walk 1–2 minutes (repeat for 20–25 minutes)</li>
+            <li><strong>Cool down:</strong> 5 minutes walking + light stretching</li>
+        </ul>
+
+        <p>
+            Invest in well-fitting running shoes to reduce joint stress, avoid blisters, and prevent common injuries 
+            like shin splints. Increase running time by no more than 10% per week.
+        </p>
+    </div>
+</div>
+
+<div id="trail" class="modal">
+    <div class="modal-content">
+
+        <a href="#Other-Topics" class="close">&times;</a>
+
+        <h2>Trail Running Basics: Gear and Safety</h2>
+        <p>
+            Trail running offers softer surfaces, scenic views, and a full-body workout. 
+            However, it requires proper gear and awareness of surroundings. 
+        </p>
+
+        <h3>Essential Gear</h3>
+        <ul>
+            <li><strong>Trail Shoes:</strong> Look for grippy outsoles, rock plates, and durable uppers.</li>
+            <li><strong>Hydration:</strong> Carry a handheld bottle, hydration belt, or vest.</li>
+            <li><strong>Safety Tools:</strong> Whistle, map/GPS, small first-aid kit.</li>
+            <li><strong>Clothing:</strong> Moisture-wicking layers; avoid cotton.</li>
+        </ul>
+
+        <h3>Safety Tips</h3>
+        <ul>
+            <li>Run with a buddy or tell someone your route.</li>
+            <li>Check weather and trail conditions.</li>
+            <li>Watch your footing — roots and rocks require shorter strides.</li>
+            <li>Carry your phone with a charged battery.</li>
+        </ul>
+    </div>
+</div>
+
+<div id="form" class="modal">
+    <div class="modal-content">
+
+        <a href="#Other-Topics" class="close">&times;</a>
+       
+        <h2>Running Tutorial: Improve Your Form</h2>
+
+        <p>Proper running form is essential to improve efficiency, reduce injury risk, and maximize performance. Key elements include posture, foot strike, cadence, and breathing. Small adjustments can make long-term running easier and more enjoyable.</p>
+
+        <ul>
+            <li><strong>Posture:</strong> Keep your back straight, shoulders relaxed, and head aligned with your spine.</li>
+            <li><strong>Foot Strike:</strong> Aim for mid-foot landing rather than heavy heel strikes to reduce impact.</li>
+            <li><strong>Cadence:</strong> Increase your step rate slightly to maintain a smooth, consistent rhythm.</li>
+            <li><strong>Arm Movement:</strong> Keep elbows bent at ~90°, swing arms forward/back, not across the body.</li>
+            <li><strong>Breathing:</strong> Use deep belly breaths to maintain oxygen supply, especially during long runs.</li>
+        </ul>
+
+        <p>The video below demonstrates these techniques in action, providing visual cues to help you practice and internalize proper running mechanics. Watch carefully and try to mimic the motions during your own runs.</p>
+
+        <div class="embed-video">
+            <iframe src="https://www.youtube.com/embed/brFHyOtTwH4?si=-RlSi3WuKCIPgthZ" allowfullscreen></iframe>
+        </div>
+    </div>
+</div>
+
+
+<!-- FOOTER -->
+</div>
+</div>
+
+<footer>
+        <p>&copy; RunNerd 2025 | Made by Mazin Dagadas</p>
+</footer>
+
+</body>
+</html>

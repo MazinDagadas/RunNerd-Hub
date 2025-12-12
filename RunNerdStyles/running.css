@@ -1,0 +1,658 @@
+/* CSS Variables */
+        :root {
+            --primary: #1A1A1A;
+            --secondary: #FFD447;
+            --dark: #1A1A1A;
+            --light: #FFFFFF;
+            --gray: #e0e0e0;
+            --text: #1A1A1A;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+
+/* Reset and Base Styles */
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+            height: 100%;
+        }
+
+body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+/* Header Styles */
+
+header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            text-align: center;
+            padding: 2rem 1rem;
+            color: var(--light);
+            box-shadow: var(--shadow);
+        }
+        
+
+header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+header p {
+            font-size: 1.1rem;
+            max-width: 800px;   
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        
+/* Navigation Styles */
+nav {
+            background-color: var(--light);
+            padding: 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+.nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 1rem;
+        }
+
+.logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+.burger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 10px;
+        }
+
+.burger span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--dark);
+            margin: 3px 0;
+            transition: var(--transition);
+        }
+
+.nav-links {
+            display: flex;
+        }
+
+.nav-links a {
+            color: var(--dark);
+            margin: 0 15px;
+            text-decoration: none;
+            padding: 1rem 0;
+            font-weight: 500;
+            position: relative;
+            transition: var(--transition);
+        }
+
+.nav-links a:hover {
+            color: var(--primary);
+        }
+
+.nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--secondary);
+            transition: var(--transition);
+        }
+.nav-links a:hover::after {
+            width: 100%;
+        }
+
+/* Container Styles */
+.container { 
+    max-width: 1200px; 
+    margin: 2rem auto; 
+    padding: 0 1rem;
+    flex: unset; 
+}
+
+.container h2 {
+    color: var(--primary);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.container p {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.category { 
+            margin-bottom: 3rem; 
+        }
+
+.category h2 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--gray);
+            display: flex;
+            align-items: center;
+        }
+
+.category h2 i {
+            margin-right: 10px;
+            color: var(--secondary);
+        }
+
+
+/* VIDEO SECTION */
+.video-section {
+    margin: 2rem 0;
+    padding: 1rem;
+    background: #f7f7f7;
+    border-radius: 10px;
+}
+
+.video-section h3 {
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+
+/* Articles Container */
+.artic-container { 
+    max-width: 1200px; 
+    margin: 2rem auto; 
+    padding: 0 1rem;
+    flex: unset;
+}
+
+.artic-container h2 {
+    color: var(--primary);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+       
+.articles-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+            gap: 1.5rem; 
+        }
+
+        
+ /* Article Main Styles */
+       
+.article { 
+            background: var(--light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            border: 1px solid #ccc;
+            border-width: 3px;
+        }
+
+.article:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            border-color: #FFD447;
+        }
+
+.article-img {
+            height: 180px;
+            overflow: hidden;
+        }
+
+.article img { 
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+.article:hover img {
+            transform: scale(1.05);
+        }
+
+.article-content {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+.article h3 { 
+            color: var(--primary); 
+            font-size: 1.3rem; 
+            margin-bottom: 0.75rem; 
+            line-height: 1.3;
+        }
+
+.article p { 
+            color: #666;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+.article-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 1rem;
+        }
+
+        
+.button {
+            background-color: var(--primary);
+            color: var(--light);
+            border: none;
+            padding: 0.75rem 1.5rem;
+            cursor: pointer;
+            font-size: 0.9rem;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+.button:hover {
+            background-color: #FFD447;
+            transform: translateY(-2px);
+        }
+
+/* --- CSS ONLY ACCORDION STYLES --- */
+
+/* 1. Style the clickable header/button */
+.accordion-header {
+    display: block;
+    cursor: pointer;
+    background-color: #f0f0f0; /* Light background for the bar */
+    color: #333;
+    padding: 12px 15px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 15px auto;
+    font-weight: bold;
+    user-select: none;
+    transition: background-color 0.2s;
+}
+
+.accordion-header:hover {
+    background-color: #e0e0e0;
+}
+
+/* 2. Style the content container and hide it by default */
+.accordion-content {
+    max-height: 0; /* Key: This hides the content */
+    overflow: hidden; /* Key: Hides anything outside the 0px height */
+    transition: max-height 0.4s ease-out; /* Smooth folding animation */
+    padding: 0 15px;
+}
+
+.accordion-content p {
+    margin-top: 0;
+    padding-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* 3. THE HACK LOGIC: When the hidden checkbox is checked, expand the content */
+#about-toggle:checked ~ .accordion-content {
+    /* Use a value large enough to hold all the content, e.g., 500px */
+    max-height: 500px; 
+}
+
+/* 4. Optional: Add a visual indicator to the button (e.g., a plus/minus sign) */
+.accordion-header::after {
+    content: " \25BC"; /* Down arrow Unicode */
+    float: right;
+    transition: transform 0.4s;
+}
+
+#about-toggle:checked + .accordion-header::after {
+    content: " \25B2"; /* Up arrow Unicode (or rotate the down arrow) */
+}
+
+   
+.social-links {
+    margin: 20px 0; /* Add space above and below the icons */
+    text-align: center; /* Center the icons, adjust as needed */
+}
+
+.social-links a {
+    text-decoration: none;
+    margin: 0 10px; /* Space between the icons */
+    color: #333; /* Default icon color */
+    transition: color 0.3s;
+}
+
+.social-links a i {
+    font-size: 2.5em; /* Make the icons large and visible */
+}
+
+/* Hover effects */
+.social-links a:hover {
+    color: #FFD447; /* Highlight the icon on hover with your brand color */
+}
+
+
+
+
+
+
+
+
+
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            overflow-y: auto;
+            padding: 2rem 1rem;
+            display: flex; /* Temporary: Use flex for centering */
+            justify-content: center;/* ADDED: Initial alignment for centering when it appears */
+            align-items: center; /* Center the modal content vertically */ 
+            visibility: hidden;
+            opacity: 0;
+            transition: visibility 0s 0.3s, opacity 0.3s ease; /* Hide after transition */
+}
+        
+
+
+        .modal-content {
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 800px;
+            max-height: 90vh;
+            min-height: 300px;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            animation: modalFadeIn 0.3s ease;
+        }
+
+       
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .close { 
+            color: var(--dark); 
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+            font-size: 2rem; 
+            font-weight: bold; 
+            transition: var(--transition);
+            background: none;
+            border: none;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            text-decoration: none;
+        }
+
+        .close:hover {
+            color: var(--primary);
+            background-color: rgba(0,0,0,0.05);
+        }
+
+        .modal-content h2 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-right: 2rem;
+        }
+
+        .modal-content h3 {
+            color: var(--dark);
+            margin: 1.5rem 0 0.75rem;
+        }
+
+        .modal-content ul, .modal-content ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Modal Styles */
+
+    
+/* ** CRITICAL ADDITION: This makes the modal appear ** */
+.modal:target {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 0.3s ease; /* Show instantly */
+}
+
+
+
+
+ .embed-video {
+            position: relative;
+            width: 100%;
+        padding-bottom: 56.25%; /* 16:9 aspect ratio */
+        height: 0;
+        overflow: hidden;
+        border-radius: 10px;
+        }
+
+.embed-video iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        }
+
+
+/* Contact Section */
+.about-contact {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid #e0e0e0;      
+    border-radius: 12px;            
+    background: #fafafa;           
+    transition: 0.3s ease;
+}
+
+/* Subtle hover pop-out (optional) */
+.about-contact:hover {
+    border-color: #c2c2c2;
+    background: #ffffff;
+}
+
+.about-contact h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #222;
+    text-align: center;
+}
+
+.about-contact p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* Contact Button */
+.contact-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 26px;
+    background: #000000;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.25s ease-in-out;
+}
+
+.contact-btn:hover {
+    background: #FFD447;
+}
+
+
+/* Footer Styles */
+footer {
+    background-color: #272727;
+    text-align: center;
+    padding: 20px;
+    color: #f9fafb;
+    border-top: 1px solid #dee2e6;
+    margin-top: auto; /* This pushes the footer to the bottom */
+    width: 100%;
+}
+       
+
+  /* Responsive Styles */
+
+@media (max-width: 768px) {
+
+            header h1 {
+
+                font-size: 2rem;
+
+            }
+
+           
+
+.nav-container {
+
+                flex-direction: column;
+
+                align-items: flex-start;
+
+                padding: 0.5rem 1rem;
+
+            }
+
+           
+
+            .burger {
+
+                display: flex;
+
+                position: absolute;
+
+                right: 1rem;
+
+                top: 0.5rem;
+
+            }
+
+           
+
+            .nav-links {
+
+                display: none;
+
+                flex-direction: column;
+
+                width: 100%;
+
+                padding: 1rem 0;
+
+            }
+
+           
+
+            .nav-links.active {
+
+                display: flex;
+
+            }
+
+           
+
+            .nav-links a {
+
+                margin: 5px 0;
+
+                padding: 0.75rem 0;
+
+            }
+
+           
+
+            .articles-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+           
+
+            .modal-content {
+
+                padding: 1.5rem;
+
+                width: 95%;
+
+            }
+
+           
+
+            .back-to-top {
+
+                bottom: 1rem;
+
+                right: 1rem;
+
+            }
+
+        }
